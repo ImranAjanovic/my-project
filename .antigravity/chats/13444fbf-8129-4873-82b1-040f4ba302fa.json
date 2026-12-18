@@ -3,7 +3,7 @@
   "name": "PROMPT ================================================================== Build a mobile-first, polished,",
   "createdAt": "2026-12-18T04:27:07.457Z",
   "filename": "13444fbf-8129-4873-82b1-040f4ba302fa.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "c37023ac-49b9-44e1-accd-7bd4d366c66f",
@@ -14,6 +14,30 @@
       "client_type": "gemini-bridge",
       "parent_message_id": null,
       "created_at": "2026-12-18T04:28:07.396Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "af67a83e-d014-4e1d-b050-9aa8fda8314c",
+      "role": "agent",
+      "content": "I stopped after 30 minutes without getting anywhere.\n\nAnything I had already written is still here. This usually means the model I was\nusing has no capacity left this week — try another one from the model picker — or\nthat the task is a big one, in which case ask for it a step at a time.",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "c37023ac-49b9-44e1-accd-7bd4d366c66f",
+      "created_at": "2026-12-18T04:58:10.600Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "8f1e2400-cb83-4f81-b0f6-730a06831c9d",
+      "role": "user",
+      "content": "prompt",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T04:58:10.605Z",
       "sender": "ios",
       "is_cancelled": false
     }
