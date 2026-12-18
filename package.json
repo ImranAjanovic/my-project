@@ -1,22 +1,19 @@
 {
-  "name": "workspace",
+  "name": "termin",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Termin - 6-a-side Friday football at Kod Šabe",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ImranAjanovic/my-project.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/ImranAjanovic/my-project/issues"
-  },
-  "homepage": "https://github.com/ImranAjanovic/my-project#readme",
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",
     "canvas-confetti": "^1.9.4",
@@ -35,7 +32,6 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "postcss": "^8.5.35",
-    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
 }

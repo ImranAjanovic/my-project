@@ -7,8 +7,12 @@ target/
 vendor/
 .gradle/
 DerivedData/
-.next/cache/
+.next/
 .turbo/
 .cache/
 .DS_Store
 *.log
+.env.local
+.env.*.local
+data/
+storage/
