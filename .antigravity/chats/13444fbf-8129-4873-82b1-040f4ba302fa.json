@@ -40,6 +40,30 @@
       "created_at": "2026-12-18T04:58:10.605Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "2a05af56-1c7a-47c8-94b3-b506d2fa496b",
+      "role": "agent",
+      "content": "I stopped after 30 minutes without getting anywhere.\n\nAnything I had already written is still here. This usually means the model I was\nusing has no capacity left this week — try another one from the model picker — or\nthat the task is a big one, in which case ask for it a step at a time.",
+      "status": "error",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "8f1e2400-cb83-4f81-b0f6-730a06831c9d",
+      "created_at": "2026-12-18T05:28:14.742Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "4117693c-22ef-43a6-bcde-7a8fbc7021af",
+      "role": "user",
+      "content": "how do I see a preview of your work",
+      "status": "pending",
+      "model": "auto",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T05:28:14.744Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
