@@ -6,7 +6,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
 import { Home, LogOut, Shield, User, Users } from 'lucide-react';
 import { useApp } from './AppProviders';
-import { Avatar } from './Avatar';
+import { Avatar } from './ui/Avatar';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { user, logout } = useApp();
